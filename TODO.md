@@ -1,0 +1,5 @@
+- [x] Update HTML title and logo to Instagram
+- [x] Change CSS styling to Instagram theme (gradients, colors)
+- [x] Add hidden feed section with sample posts
+- [x] Update JavaScript to handle login and show feed
+- [x] Test the app by opening in browser
